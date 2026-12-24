@@ -5,4 +5,6 @@ Files in workspace:
 - Training_data_uhi_index 2025-02-04.csv
 - weather_data.csv
 
+Make sure to upload each file separately in .csv format/ 
+
 Suggested fix: update `uhi_model.py` to use relative paths and optionally rename or select the correct UHI dataset file.
